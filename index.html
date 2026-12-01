@@ -2,268 +2,233 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pruthvi Bijjarapu</title>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="style.css"/>
+  <meta name="description" content="Pruthvi Bijjarapu — CSE @ MGIT, AI Builder @ OAKS. Full-stack and AI/ML projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <!-- NAV -->
-  <nav>
-    <span class="nav-logo">PB.</span>
+  <nav class="nav">
+    <a href="#top" class="nav-logo">PB<span>.</span></a>
     <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
-      <a href="resume.pdf" class="btn-nav" target="_blank">Resume ↗</a>
+      <a href="resume.pdf" class="btn btn-yellow btn-sm" target="_blank" rel="noopener">Resume ↗</a>
     </div>
-    <button class="hamburger" onclick="toggleMenu()">☰</button>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu(this)">☰</button>
   </nav>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#about" onclick="toggleMenu()">About</a>
-    <a href="#projects" onclick="toggleMenu()">Projects</a>
     <a href="#experience" onclick="toggleMenu()">Experience</a>
+    <a href="#projects" onclick="toggleMenu()">Projects</a>
+    <a href="#skills" onclick="toggleMenu()">Skills</a>
     <a href="#contact" onclick="toggleMenu()">Contact</a>
-    <a href="resume.pdf" target="_blank">Resume ↗</a>
+    <a href="resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
   </div>
 
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-tag">[Available for Internships — 2027 Grad]</div>
-    <h1 class="hero-name">PRUTHVI<br/>BIJJARAPU</h1>
-    <div class="hero-sub">
-      <span class="hero-role">Full-Stack Dev</span>
-      <span class="hero-sep">×</span>
-      <span class="hero-role">AI/ML Builder</span>
-      <span class="hero-sep">×</span>
-      <span class="hero-role">CSE @ MGIT</span>
-    </div>
-    <p class="hero-desc">I build scalable systems, intelligent pipelines,<br/>and production-ready web apps that actually ship.</p>
-    <div class="hero-btns">
-      <a href="#projects" class="btn-primary">VIEW PROJECTS</a>
-      <a href="resume.pdf" class="btn-secondary" target="_blank">DOWNLOAD RESUME</a>
-    </div>
-    <div class="hero-stats">
-      <div class="stat-box">
-        <span class="stat-num">320+</span>
-        <span class="stat-label">LeetCode</span>
-      </div>
-      <div class="stat-box">
-        <span class="stat-num">8.87</span>
-        <span class="stat-label">CGPA / 10</span>
-      </div>
-      <div class="stat-box">
-        <span class="stat-num">3</span>
-        <span class="stat-label">Projects</span>
-      </div>
-      <div class="stat-box">
-        <span class="stat-num">2</span>
-        <span class="stat-label">Internships</span>
-      </div>
-    </div>
-  </section>
+  <main id="top">
 
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="section-label">// 01 — ABOUT</div>
-    <div class="about-grid">
-      <div class="about-text-box">
-        <h2>Who am I?</h2>
-        <p>B.Tech Computer Science student at <strong>Mahatma Gandhi Institute of Technology</strong>, Hyderabad. Graduating April 2027 with a CGPA of 8.87.</p>
-        <p>I'm into building things end-to-end — from REST APIs and microservices to RL agents that optimize warehouses. If it's a hard problem with a systems angle, I'm interested.</p>
-        <p>Also certified in <strong>Oracle Cloud Infrastructure</strong> and <strong>ServiceNow System Administration</strong>. Active on LeetCode (320+ problems).</p>
-        <div class="about-links">
-          <a href="https://github.com/Pruthvi2911" target="_blank" class="pill-link">GitHub ↗</a>
-          <a href="https://linkedin.com/in/pruthvi-bijjarapu29" target="_blank" class="pill-link">LinkedIn ↗</a>
-        </div>
-      </div>
-      <div class="skills-box">
-        <div class="skill-group">
-          <span class="skill-group-label">LANGUAGES</span>
-          <div class="skill-tags">
-            <span class="tag">Java</span><span class="tag">Python</span><span class="tag">C</span><span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">R</span>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="bento hero-bento">
+
+        <div class="tile tile-name reveal">
+          <span class="sticker">Open to 2027 roles ✦</span>
+          <p class="eyebrow">// Hyderabad, India</p>
+          <h1 class="hero-name">PRUTHVI<br />BIJJARAPU</h1>
+          <p class="hero-desc">Full-stack dev &amp; AI builder. I turn real problems into products that ship — RAG pipelines, RL agents, and the React apps around them.</p>
+          <div class="btn-row">
+            <a href="#projects" class="btn btn-ink">View projects</a>
+            <a href="resume.pdf" class="btn btn-paper" target="_blank" rel="noopener">Download resume</a>
           </div>
         </div>
-        <div class="skill-group">
-          <span class="skill-group-label">FRONTEND</span>
-          <div class="skill-tags">
-            <span class="tag">React.js</span><span class="tag">HTML/CSS</span><span class="tag">Figma</span><span class="tag">Socket.io</span>
-          </div>
+
+        <div class="tile tile-pink tile-now reveal">
+          <span class="badge">PREV · 2026</span>
+          <p class="tile-kicker">AI Builder</p>
+          <p class="tile-big">@ OAKS</p>
+          <p class="tile-note">1 of 5 selected · built an AI-native CRM</p>
         </div>
-        <div class="skill-group">
-          <span class="skill-group-label">BACKEND</span>
-          <div class="skill-tags">
-            <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">FastAPI</span><span class="tag">REST APIs</span>
-          </div>
+
+        <div class="tile tile-yellow reveal">
+          <p class="stat">420<sup>+</sup></p>
+          <p class="stat-label">LeetCode solved</p>
         </div>
-        <div class="skill-group">
-          <span class="skill-group-label">AI / ML</span>
-          <div class="skill-tags">
-            <span class="tag">PyTorch</span><span class="tag">Stable-Baselines3</span><span class="tag">Gymnasium</span><span class="tag">NumPy</span><span class="tag">Pandas</span>
-          </div>
+
+        <div class="tile tile-blue reveal">
+          <p class="stat">8.95</p>
+          <p class="stat-label">CGPA / 10 · MGIT CSE '27</p>
         </div>
-        <div class="skill-group">
-          <span class="skill-group-label">DATABASES & TOOLS</span>
-          <div class="skill-tags">
-            <span class="tag">MongoDB</span><span class="tag">Oracle SQL</span><span class="tag">Docker</span><span class="tag">Git</span><span class="tag">Postman</span><span class="tag">Linux</span>
-          </div>
-        </div>
+
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>RAG</span><span>✦</span><span>FastAPI</span><span>✦</span><span>React</span><span>✦</span><span>Node.js</span><span>✦</span><span>ChromaDB</span><span>✦</span><span>LangChain</span><span>✦</span><span>Stable-Baselines3</span><span>✦</span><span>Docker</span><span>✦</span><span>Kubernetes</span><span>✦</span><span>MongoDB</span><span>✦</span>
+        <span>RAG</span><span>✦</span><span>FastAPI</span><span>✦</span><span>React</span><span>✦</span><span>Node.js</span><span>✦</span><span>ChromaDB</span><span>✦</span><span>LangChain</span><span>✦</span><span>Stable-Baselines3</span><span>✦</span><span>Docker</span><span>✦</span><span>Kubernetes</span><span>✦</span><span>MongoDB</span><span>✦</span>
       </div>
     </div>
-  </section>
 
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="section-label">// 02 — PROJECTS</div>
-    <div class="projects-grid">
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2 class="section-label reveal">// 01 — Experience</h2>
+      <div class="exp-list">
 
-      <div class="project-card">
-        <div class="project-header">
-          <span class="project-year">2026</span>
-          <div class="project-links">
-            <a href="https://github.com/Pruthvi2911" target="_blank" class="btn-ghost">GitHub ↗</a>
+        <article class="exp-card reveal">
+          <header class="exp-head">
+            <div>
+              <h3 class="exp-role">AI Builders Intern</h3>
+              <p class="exp-company">OAKS Solutions Pvt. Ltd. · Hyderabad</p>
+            </div>
+            <span class="chip chip-pink">2026</span>
+          </header>
+          <ul class="exp-points">
+            <li>Selected as <b>1 of 5</b> AI Builders for an 8-week program turning real business problems into AI products.</li>
+            <li>Built an AI-native CRM for <b>Siya</b>, a Europe-based EdTech company — it remembers every conversation with a school and brings that context back next time.</li>
+            <li>Designed the sales workflow around a Kanban pipeline from first contact to signed deal, with analytics on how outreach converts.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card reveal">
+          <header class="exp-head">
+            <div>
+              <h3 class="exp-role">Front-End Developer &amp; UI/UX Designer Intern</h3>
+              <p class="exp-company">ASTKSHR DigiSigns · Remote</p>
+            </div>
+            <span class="chip chip-blue">2025</span>
+          </header>
+          <ul class="exp-points">
+            <li>Turned Figma designs into <b>10+</b> responsive React screens, integrated with REST APIs across Agile sprints.</li>
+            <li>Built a reusable, prop-driven component library so new screens became a matter of assembling existing pieces.</li>
+            <li>Ran usability tests, fixed cross-device layout breaks, and kept releases stable through code reviews and unit tests.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="section-label reveal">// 02 — Projects</h2>
+      <div class="bento proj-bento">
+
+        <article class="tile proj proj-wide tile-pink reveal">
+          <div class="proj-top">
+            <span class="badge"><i class="dot"></i>BUILDING NOW</span>
+            <a href="https://github.com/Pruthvi2911/animetv" target="_blank" rel="noopener" class="link-arrow">GitHub ↗</a>
           </div>
-        </div>
-        <h3 class="project-title">DarkStore-AI</h3>
-        <p class="project-subtitle">Autonomous Warehouse Slotting & Picking Optimizer</p>
-        <p class="project-desc">ILP solver + PPO reinforcement learning agent that optimizes warehouse shelf layouts for 88 SKUs on a 13×13 grid. Cut picker travel distance by 35%, boosted order-picking success rate from 15% → 60% (4× improvement) over 200K training timesteps.</p>
-        <div class="project-stack">
-          <span class="mono-tag">Python</span><span class="mono-tag">PyTorch</span><span class="mono-tag">Stable-Baselines3</span><span class="mono-tag">PuLP</span><span class="mono-tag">Streamlit</span>
-        </div>
-      </div>
+          <h3 class="proj-title">AnimeTV</h3>
+          <p class="proj-sub">Turns an existing anime site into a TV app you drive with the remote</p>
+          <p class="proj-desc">An Android TV client with a modular data layer that maps a website's pages into a Netflix-style home screen, search with voice input, episode lists and a full-screen player. Every remote key is mapped to a site action — skip, next episode, quality, server, sub/dub — with resume and intro skip built in.</p>
+          <div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Android TV</span></div>
+        </article>
 
-      <div class="project-card accent">
-        <div class="project-header">
-          <span class="project-year">2025</span>
-          <div class="project-links">
-            <a href="https://github.com/Pruthvi2911" target="_blank" class="btn-ghost">GitHub ↗</a>
+        <article class="tile proj proj-wide tile-blue reveal">
+          <div class="proj-top">
+            <span class="badge"><i class="dot"></i>BUILDING NOW</span>
           </div>
-        </div>
-        <h3 class="project-title">JobSense</h3>
-        <p class="project-subtitle">AI-Powered Microservices Job Matching Platform</p>
-        <p class="project-desc">Distributed microservices backend for semantic resume-to-job matching. Processes 50+ resumes across independently deployable containerized REST services. Vector similarity search via sentence-transformers.</p>
-        <div class="project-stack">
-          <span class="mono-tag">FastAPI</span><span class="mono-tag">Node.js</span><span class="mono-tag">MongoDB</span><span class="mono-tag">Docker</span><span class="mono-tag">Python</span>
-        </div>
-      </div>
+          <h3 class="proj-title">UDISE+ Automation</h3>
+          <p class="proj-sub">Automating schools' data entry on India's UDISE+ portal</p>
+          <p class="proj-desc">UDISE+ is the Ministry of Education's national system where every school reports its students, teachers and infrastructure each year. I'm building a tool that automates that reporting for schools, so staff aren't keying the same records in by hand.</p>
+          <div class="tags"><span>Automation</span><span>GovTech</span></div>
+        </article>
 
-      <div class="project-card">
-        <div class="project-header">
-          <span class="project-year">2025</span>
-          <div class="project-links">
-            <a href="https://github.com/Pruthvi2911" target="_blank" class="btn-ghost">GitHub ↗</a>
+        <article class="tile proj tile-yellow reveal">
+          <div class="proj-top">
+            <span class="chip">2026</span>
+            <a href="https://github.com/Pruthvi2911" target="_blank" rel="noopener" class="link-arrow">GitHub ↗</a>
           </div>
-        </div>
-        <h3 class="project-title">QR Attendance</h3>
-        <p class="project-subtitle">Real-Time Smart Attendance System</p>
-        <p class="project-desc">Real-time QR authentication with 10-second dynamic token rotation, hardware-level device binding, JWT session management, and bcrypt security. Live faculty dashboard via Socket.io. Cut manual record-keeping by 80%.</p>
-        <div class="project-stack">
-          <span class="mono-tag">React.js</span><span class="mono-tag">Socket.io</span><span class="mono-tag">MongoDB</span><span class="mono-tag">JWT</span><span class="mono-tag">Node.js</span>
-        </div>
+          <h3 class="proj-title">DarkStore-AI</h3>
+          <p class="proj-sub">Warehouse planner for quick-commerce dark stores</p>
+          <p class="proj-desc">Decides where each product sits and how pickers should walk so orders get packed faster. Shelf placement is solved as an ILP in PuLP; picker routes come from a PPO agent trained in a custom Gymnasium environment, animated in Streamlit.</p>
+          <div class="tags"><span>Python</span><span>PuLP</span><span>Stable-Baselines3</span><span>Streamlit</span></div>
+        </article>
+
+        <article class="tile proj tile-paper reveal">
+          <div class="proj-top">
+            <span class="chip chip-lime">2025</span>
+            <a href="https://github.com/Pruthvi2911/JobSense" target="_blank" rel="noopener" class="link-arrow">GitHub ↗</a>
+          </div>
+          <h3 class="proj-title">JobSense</h3>
+          <p class="proj-sub">RAG job matcher that explains every match</p>
+          <p class="proj-desc">Reads a resume, finds the jobs that genuinely fit, and explains why each one matches and which skills are missing. Job postings live in ChromaDB; LLM explanations are grounded only in the retrieved descriptions. Node.js and FastAPI services on Docker Compose.</p>
+          <div class="tags"><span>FastAPI</span><span>Node.js</span><span>ChromaDB</span><span>LLM API</span><span>Docker</span></div>
+        </article>
+
+        <article class="tile proj tile-paper reveal">
+          <div class="proj-top">
+            <span class="chip chip-pink">2025</span>
+            <a href="https://github.com/Pruthvi2911/rtp_project" target="_blank" rel="noopener" class="link-arrow">GitHub ↗</a>
+          </div>
+          <h3 class="proj-title">Smart Attendance</h3>
+          <p class="proj-sub">QR attendance that stops proxy check-ins</p>
+          <p class="proj-desc">The QR code changes every few seconds, so an old screenshot no longer works, and each student can check in once per session. Faculty get a live dashboard that fills in as students arrive, with CSV export.</p>
+          <div class="tags"><span>React</span><span>Socket.io</span><span>Express</span><span>MongoDB</span><span>JWT</span></div>
+        </article>
+
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="section-label">// 03 — EXPERIENCE</div>
-    <div class="exp-table">
-
-      <div class="exp-row" onclick="toggleExp(this)">
-        <div class="exp-meta">
-          <span class="exp-year">2025</span>
-          <span class="exp-role">Front-End & UI/UX Dev Intern</span>
-          <span class="exp-company">ASTKSHR DigiSigns</span>
-          <span class="exp-type">Remote</span>
-          <span class="exp-arrow">+</span>
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="section-label reveal">// 03 — Skills &amp; certs</h2>
+      <div class="bento skills-bento">
+        <div class="tile tile-lime reveal">
+          <p class="skill-label">AI &amp; LLMs</p>
+          <div class="tags"><span>RAG</span><span>Embeddings</span><span>ChromaDB</span><span>LangChain</span><span>LLM Agents</span><span>RL · SB3</span></div>
         </div>
-        <div class="exp-detail">
-          <p>Translated Figma designs into 10+ production-ready React interfaces. Built reusable component library reducing dev cycle time by ~20%. Integrated RESTful APIs and delivered 100% of sprint use-cases on schedule.</p>
+        <div class="tile tile-blue reveal">
+          <p class="skill-label">Web</p>
+          <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>FastAPI</span><span>REST</span><span>Socket.io</span></div>
         </div>
-      </div>
-
-      <div class="exp-row" onclick="toggleExp(this)">
-        <div class="exp-meta">
-          <span class="exp-year">2025</span>
-          <span class="exp-role">System Administrator Intern</span>
-          <span class="exp-company">ServiceNow (Cohort 3)</span>
-          <span class="exp-type">Virtual</span>
-          <span class="exp-arrow">+</span>
+        <div class="tile tile-paper reveal">
+          <p class="skill-label">Languages</p>
+          <div class="tags"><span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span></div>
         </div>
-        <div class="exp-detail">
-          <p>Automated ITSM workflows for incident, change, and request management — cut manual touchpoints by ~30%. Managed access controls across 3+ permission tiers. Completed 100% of admin training in 6 weeks.</p>
+        <div class="tile tile-paper reveal">
+          <p class="skill-label">Data &amp; ML</p>
+          <div class="tags"><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span></div>
         </div>
-      </div>
-
-      <div class="exp-row" onclick="toggleExp(this)">
-        <div class="exp-meta">
-          <span class="exp-year">2025</span>
-          <span class="exp-role">Technical Lead</span>
-          <span class="exp-company">Smart India Hackathon</span>
-          <span class="exp-type">On-site</span>
-          <span class="exp-arrow">+</span>
+        <div class="tile tile-pink reveal">
+          <p class="skill-label">Tools</p>
+          <div class="tags"><span>Git</span><span>Docker</span><span>Kubernetes</span><span>Postman</span><span>Figma</span></div>
         </div>
-        <div class="exp-detail">
-          <p>Shortlisted among top college teams. Led end-to-end technical architecture and delivered a working prototype within a 24-hour competitive window.</p>
-        </div>
-      </div>
-
-      <div class="exp-row" onclick="toggleExp(this)">
-        <div class="exp-meta">
-          <span class="exp-year">2023</span>
-          <span class="exp-role">Design Team Member</span>
-          <span class="exp-company">Nova Literary Club, MGIT</span>
-          <span class="exp-type">On-site</span>
-          <span class="exp-arrow">+</span>
-        </div>
-        <div class="exp-detail">
-          <p>Created 20+ promotional visuals and digital assets in Figma and Canva for 5+ institutional workshops and student events, maintaining consistent branding across all publications.</p>
+        <div class="tile tile-ink reveal">
+          <p class="skill-label">Certified</p>
+          <p class="cert">OCI 2025 AI Foundations Associate</p>
+          <p class="cert">OCI 2025 Foundations Associate</p>
         </div>
       </div>
+    </section>
 
-    </div>
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="contact tile tile-yellow reveal">
+        <p class="eyebrow">// 04 — Contact</p>
+        <h2 class="contact-heading">LET'S TALK.</h2>
+        <p class="contact-sub">Open to 2027 roles, internships, and hard problems with a systems angle.</p>
+        <div class="btn-row">
+          <a href="mailto:pruthvibijjarapu2911@gmail.com" class="btn btn-ink">Email ↗</a>
+          <a href="https://www.linkedin.com/in/pruthvi-bijjarapu29" class="btn btn-paper" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/Pruthvi2911" class="btn btn-paper" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://leetcode.com/u/pruthvi_2911/" class="btn btn-paper" target="_blank" rel="noopener">LeetCode ↗</a>
+        </div>
+      </div>
+    </section>
 
-    <!-- CERTS -->
-    <div class="certs-row">
-      <div class="cert-card">
-        <span class="cert-issuer">ORACLE CLOUD</span>
-        <span class="cert-name">OCI 2025 AI Foundations Associate</span>
-      </div>
-      <div class="cert-card">
-        <span class="cert-issuer">ORACLE CLOUD</span>
-        <span class="cert-name">OCI 2025 Foundations Associate</span>
-      </div>
-      <div class="cert-card">
-        <span class="cert-issuer">SERVICENOW</span>
-        <span class="cert-name">Administration Fundamentals (Micro-Cert)</span>
-      </div>
-      <div class="cert-card">
-        <span class="cert-issuer">SERVICENOW</span>
-        <span class="cert-name">Welcome to ServiceNow (Micro-Cert)</span>
-      </div>
-    </div>
-  </section>
+  </main>
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="section-label">// 04 — CONTACT</div>
-    <div class="contact-inner">
-      <h2 class="contact-heading">LET'S TALK.</h2>
-      <p class="contact-sub">Open to internships, collabs, and interesting problems.</p>
-      <div class="contact-links">
-        <a href="mailto:pruthvibijjarapu2911@gmail.com" class="contact-btn">EMAIL ↗</a>
-        <a href="https://linkedin.com/in/pruthvi-bijjarapu29" target="_blank" class="contact-btn">LINKEDIN ↗</a>
-        <a href="https://github.com/Pruthvi2911" target="_blank" class="contact-btn">GITHUB ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <span>Built by Pruthvi Bijjarapu — 2025</span>
-    <span class="mono">pruthvibijjarapu2911@gmail.com</span>
+  <footer class="footer">
+    <span>Built by Pruthvi Bijjarapu — 2026</span>
+    <a class="mono" href="mailto:pruthvibijjarapu2911@gmail.com">pruthvibijjarapu2911@gmail.com</a>
   </footer>
 
   <script src="script.js"></script>
